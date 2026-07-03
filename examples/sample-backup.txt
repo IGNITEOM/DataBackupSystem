@@ -1,0 +1,6 @@
+Backup Description: User Database Backup
+
+users_count=1500
+last_backup=2026-06-27
+database_size_mb=2450.75
+active=true
